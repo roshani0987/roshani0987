@@ -5,7 +5,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-roshani0987-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/roshani0987/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshani%20Singh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshani-singh-51857138a/)
-[![GitHub](https://img.shields.io/badge/GitHub-roshani0987-181717?style=flat&logo=github&logoColor=white)](https://github.com/roshani0987)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-AI%2FML%20Community-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
 
 ---
 
