@@ -1,50 +1,51 @@
-<h1 align="center">Hi 👋, I'm Roshani Singh</h1>
-<h3 align="center">Computer Science Undergraduate | Aspiring Software Engineer | Exploring Software Development, AI/ML & Full-Stack Engineering</h3>
+# 🥷 Roshani Singh
 
-<img align="right" alt="coding" width="380" src="https://github.com/user-attachments/assets/c025a3ea-a019-4170-80e4-22ef7298ba1f" />
+**AI/ML Systems Engineer & Full-Stack Developer** | *B.Tech CSE, ABES Engineering College ('29)*  
+*Specializing in Generative AI, Production LLM Integration, and Scalable Backend Systems*
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=roshani0987&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+[![LeetCode](https://img.shields.io/badge/LeetCode-roshani0987-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/roshani0987/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshani%20Singh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshani-singh-51857138a/)
+[![GitHub](https://img.shields.io/badge/GitHub-roshani0987-181717?style=flat&logo=github&logoColor=white)](https://github.com/roshani0987)
+
+---
+
+### 🛠️ Core Engineering Arsenal
+
+* **Languages & Core CS:** C++, Python, JavaScript, SQL, Data Structures & Algorithms, OOPs, DBMS, Operating Systems
+* **Production GenAI & AI Agents:** Generative AI, Google Gemini AI API, Prompt Engineering, LLM Integration, AI-Powered Applications
+* **Backend & Cloud Services:** Node.js, Express.js, RESTful API Development, MongoDB, JWT Authentication, RBAC, MVC Architecture
+* **Frontend Engineering:** React.js, HTML5, CSS3, Responsive Web Design
+* **AI, ML & Data Science:** Machine Learning Fundamentals, NumPy, Pandas, Exploratory Data Analysis (EDA), Data Visualization, Computer Vision Fundamentals
+* **Developer Tools:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Flagship Production Architectures
+
+| System | Core Architecture & Stack | Live Deployment |
+| :--- | :--- | :--- |
+| **AI-Powered Career Assistant** | Intelligent career assistance platform featuring Gemini AI integration for resume analysis and career recommendations. Built with React.js, Node.js, Express.js, and MongoDB. | [Repository](https://github.com/roshani0987) |
+| **CareerConnect** | Full-stack job & internship platform with secure JWT user authentication, role-based access control, profile management, and interactive application tracking. | [Repository](https://github.com/roshani0987) |
+
+---
+
+### 🎓 Academic & Research Milestones
+
+* **Institution:** ABES Engineering College, Ghaziabad — B.Tech in Computer Science & Engineering (2025 – 2029).
+* **Competitive Programming:** Solved 108+ LeetCode problems using C++ focusing on DSA optimization.
+* **Hackathon Achievement:** Shortlisted in Round 1 of the 13th PROTOCOL AI Hackathon 2026.
+* **Hackathon Experience:** Participated in 4 hackathon initiatives building AI-driven software solutions.
+
+---
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=roshani0987&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshani0987&layout=compact&theme=tokyonight" width="48%" />
 </p>
 
-- 🔭 I’m currently working on **[CareerConnect](https://github.com/roshani0987/CareerConnect)**
-- 🌱 I’m currently learning **Python, Data Analysis, Machine Learning, Generative AI, Full-Stack Development**
-- 👯 I’m looking to collaborate on **Open Source & Full-Stack Projects**
-- 🤝 I’m looking for help with **AI/ML, Generative AI & Backend Development**
-- 💬 Ask me about **C++, Data Structures & Algorithms, Python, React.js, Node.js, Software Development**
-- 📫 How to reach me **roshani0617singh@gmail.com**
-- ⚡ Fun fact **I love learning new technologies, building projects, and solving challenging problems.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/roshani-singh-51857138a" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://leetcode.com/u/singh_roshani02/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" />
-  </a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=roshani0987&theme=tokyonight" width="70%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
-</p>
-
-<h3 align="left">GitHub Streak:</h3>
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=roshani0987&theme=default&hide_border=true" alt="roshani0987 streak" />
-</p>
+> *"Building intelligent systems, solving meaningful problems, and continuously learning to engineer impactful technology."*
